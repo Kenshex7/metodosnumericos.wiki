@@ -1,5 +1,6 @@
 # Dado un rango inicial donde haya cambio de signo, dividir el rango por mitad hasta encontrar la raiz
 
+`Cosa`
 `Dado un rango inicial donde haya cambio de signo, dividir el rango por mitad hasta encontrar la raiz
 
 import math

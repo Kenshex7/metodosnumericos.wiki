@@ -1,6 +1,9 @@
 # Dado un rango inicial donde haya cambio de signo, dividir el rango por mitad hasta encontrar la raiz
 
-`import math
+`Dado un rango inicial donde haya cambio de signo, dividir el rango por mitad hasta encontrar la raiz
+
+In [20]:
+import math
 import matplotlib.pyplot as plt
 import numpy as np
 def fun(x):
@@ -35,4 +38,5 @@ for i in range(10):
     if abs(fx)<0.01:
         break
 print("la raiz es %.5f"%x0)
-la raiz es 1.50000`
+la raiz es 1.50000
+`

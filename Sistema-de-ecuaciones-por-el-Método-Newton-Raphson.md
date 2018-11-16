@@ -1,5 +1,5 @@
 #Sistema de ecuaciones por el método newton Raphshon
-'''
+```
 def dudx(x):
     return 2*x
 def dudy(y):
@@ -8,16 +8,16 @@ def dvdx(x):
     return 2*x
 def dvdy(y):
     return 2*y
-'''
+```
 
-'''
+```
 def u():
     return x**2 + y**2 -10
 def v():
     return x**2 - y**2 -1
-'''
+```
 
-'''
+```
 J = [[dudx,dudy],[dvdx,dvdy]]
 F = [[u],[v]]
 B = [[1],[1]]
@@ -45,4 +45,4 @@ for i in range(100):
 print("La solucion es",B)
 print("u",u(B[0][0],B[1][0]))
 print("v",v(B[0][0],B[1][0]))
-'''
+```

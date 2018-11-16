@@ -1,9 +1,11 @@
 # Método Punto fijo
 
-`def xnew(xprev):
+```
+def xnew(xprev):
     return (2*xprev**2 + 3)/5
+```
  
-In [9]:
+```
 X0=0
 iteraciones=1
 for i in range (100):
@@ -15,4 +17,5 @@ for i in range (100):
 print("La raiz es %.5f" %X1)
 print("Numero de iteraciones %d"%iteraciones)
 La raiz es 1.00000
-Numero de iteraciones 50`
+Numero de iteraciones 50
+```

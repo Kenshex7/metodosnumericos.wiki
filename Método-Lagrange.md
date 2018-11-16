@@ -1,6 +1,5 @@
 # Método Lagrange
-
-#Ejemplo Lagrange
+```
 from sympy import *
 import matplotlib.pyplot as plt
 import numpy as np
@@ -27,6 +26,8 @@ x=symbols('x')
 for i in range(len(x2)):
     y2.append(expr.subs(x,x2[i]))
 plt.plot(x2,y2)
-
+```
+```
 1.13 seconds
 4.11818181818182*x**3 + 2.47754545454545*x**2 - 2.96156*x + 0.33
+```

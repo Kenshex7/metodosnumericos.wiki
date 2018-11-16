@@ -1,5 +1,4 @@
-# Método por Factorización LU
-
+```
 def createMatrix(m,n, valor=0):
     C = []
     for i in range(m):
@@ -7,7 +6,9 @@ def createMatrix(m,n, valor=0):
         for j in range(n):
             C[i].append(valor)
     return C
+```
 
+```
 U = createMatrix(3,3)
 U[0] = [1,0,3]
 U[1] = [2,1,0]
@@ -37,6 +38,8 @@ for i in range(3):
         for k in range(3):
             U[j][k] += T[0][k]
 
+```
+```
 print("\nSolucion L:")
 for fila in range(len(L)):
     print(L[fila])
@@ -53,7 +56,9 @@ for i in range(3):
         if i==j:
             break
         z[i][0] -= L[i][j]*z[j][0]
+```
 
+```
 print("\nSolucion Z:")
 for fila in range(len(z)):
     print(z[fila])
@@ -71,7 +76,9 @@ for i in range(2,-1,-1):
 print("\nSolucion B:")
 for fila in range(len(b)):
     print(b[fila])
-0.059 seconds
+```
+
+```
 L:
 [1, 0, 0]
 [0, 1, 0]
@@ -91,3 +98,4 @@ Solucion B:
 [10.0]
 [7.0]
 [3.0]
+```

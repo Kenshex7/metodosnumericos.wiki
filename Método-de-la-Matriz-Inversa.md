@@ -4,7 +4,7 @@ A^-1=1/|A|
 
 |A|=Σ (-1)^i+j aij Dij
 
-In [2]:
+```
 def createMatriz(m,n,v):
 
    C = []
@@ -18,15 +18,15 @@ def createMatriz(m,n,v):
            C[i].append(v)
 
    return C
-
+```
  
-
+```
 def getDimensiones(A):
 
    return(len(A), len(A[0]))
-
+```
  
-
+```
 def sumMatrices(A,B):
 
    Am,An = getDimensiones(A)
@@ -48,7 +48,9 @@ def sumMatrices(A,B):
            C[i][j] = A[i][j] + B[i][j]
 
    return C
+```
 
+```
 def mulMatrices(A,B):
 
    Am,An = getDimensiones(A)
@@ -72,9 +74,9 @@ def mulMatrices(A,B):
                C[i][j] += A[i][k] * B[k][j]
 
    return C
-
+```
    
-
+```
 def getMenorMatriz(A,r,c):
 
    m,n = getDimensiones(A)
@@ -110,9 +112,9 @@ def getMenorMatriz(A,r,c):
  
 
    return C
-
+```
  
-
+```
 def detMatriz(A):
 
    m,n = getDimensiones(A)
@@ -138,9 +140,9 @@ def detMatriz(A):
        det += (-1)**(j)*A[0][j]*detMatriz(getMenorMatriz(A,0,j))
 
    return det
-
+```
  
-
+```
 def getMatrizAdyacente(A):
 
    m,n = getDimensiones(A)
@@ -154,9 +156,9 @@ def getMatrizAdyacente(A):
            C[i][j] = (-1)**(i+j)*detMatriz(getMenorMatriz(A,i,j))
 
    return C
-
+```
  
-
+```
 def getMatrizTranspuesta(A):
 
    m,n = getDimensiones(A)
@@ -170,9 +172,9 @@ def getMatrizTranspuesta(A):
            C[j][i] = A[i][j]
 
    return C
-
+```
  
-
+```
 def getMatrizInversa(A):
 
    detA = detMatriz(A)
@@ -198,9 +200,9 @@ def getMatrizInversa(A):
            C[i][j] = (1/detA)*adyAt[i][j]
 
    return C
-
+```
    
-
+```
 A = createMatriz(3,3,0)
 
 A[0] = [4,1,-1]
@@ -219,9 +221,6 @@ C[1] = [3]
 
 C[2] = [11]
 
- 
-
-#B = getMatrizTranspuesta(A)
 
 invA = getMatrizInversa(A)
 
@@ -230,31 +229,9 @@ print(invA)
 B = mulMatrices(invA, C)
 
 print(B)
+```
 
-#print(getMatrizAdyacente(B))
-
-#print(A)
-
-#print(getMatrizTranspuesta(A))
-0.03 seconds
+```
 [[0.2711864406779661, -0.1016949152542373, 0.11864406779661017], [-0.1016949152542373, 0.288135593220339, -0.1694915254237288], [-0.01694915254237288, -0.11864406779661017, 0.3050847457627119]]
 [[1.0], [-0.9999999999999999], [3.0000000000000004]]
-In [3]:
-A=createMatriz(6,6,0)
-A[0]=[0.866,0,-0.5,0,0,0]
-A[1]=[0.5,0,0.866,0,0,0]
-A[2]=[-0.866,-1,0,-1,0,0]
-A[3]=[-0.5,0,0,0,-1,0]
-A[4]=[0,1,0.5,0,0,0]
-A[5]=[0,0,-0.866,0,0,-1]
-C=createMatriz(6,1,0)
-C[1]=[-1000]
-invA=getMatrizInversa(A)
-B=mulMatrices(invA,C)
-#print(B)
-print("F1: " + str(B[0]))
-print("F2: " + str(B[1]))
-print("F3: " + str(B[2]))
-print("H2: " + str(B[3]))
-print("V2: " + str(B[4]))
-print("V3: " + str(B[5]))
+```

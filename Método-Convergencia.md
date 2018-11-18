@@ -1,12 +1,13 @@
 # Método de convergencia
 
-`Convergencia la diferencia entre los valores actuales y anteriores tienden a cero. Divergencia los valores varían.
+Convergencia la diferencia entre los valores actuales y anteriores tienden a cero. Divergencia los valores varían.
 
-In [2]:
+```
 def xnew(xprev):
     return (2*xprev**2 + 3)/5
+```
  
-In [4]:
+```
 import matplotlib.pyplot as plt
 #Ejemplo convergencia
 X0=0
@@ -24,8 +25,10 @@ for i in range (100):
     iteraciones+=1
 print("La raiz es %.5f" %X1)
 print("Numero de iteraciones %d"%iteraciones)
-
+```
+```
 plt.plot(X0array,X1array)
 plt.grid()
 La raiz es 1.00000
 Numero de iteraciones 50`
+```

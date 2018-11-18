@@ -30,3 +30,4 @@ plt.plot(x,[math.exp(xi)for xi in x],'r')
 ```
 [1, 2.25, 6.612928696827302, 21.841046147706642, 74.99239864778512]
 ```
+![Euler](https://raw.githubusercontent.com/Kenshex7/metodosnumericos/master/Euler.PNG)

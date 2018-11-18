@@ -11,8 +11,11 @@ x=np.linspace(a,b,n)
 y0=1
 ```
 Aquí _h_ es la longitud de cada paso para llegar del valor inicial _a_ al valor siguiente _b_.
+
 **h=(a-b)/n**
+
 Y _x_ serán valores desde _a_ a _b_ con _n_ puntos, tal como dice una de las ecucaciones de Euler.
+
 **Xn+1=Xn+h**
 
 ```
@@ -29,6 +32,7 @@ def euler(h,x,y0):
 ```
 La función _fprima_ devuelve la derivada de la función original.
 La función euler regresa un arreglo con los puntos siguientes de _y_ tomando el valor anterior mas _h_ por _fprima_ de los valores anteriores, tal como dice la ecuación de Euler.
+
 **Yn+1=Yn+h*f(Xn,Yn)**
 
 ```

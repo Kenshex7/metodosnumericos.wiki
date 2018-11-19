@@ -1,5 +1,6 @@
 # Método de Regresión Lineal
-
+Este método sirve para encontrar la pendiente que es una linea que tiende a ser un resultado aproximado a los valores reales que proporciona un estudio.
+En la regresión polinomial lo que encontramos es más bien una función que se ajuste suficiente a los puntos.
 ```
 def regPolinomial(grado, x, y):
     grado += 1

@@ -1,6 +1,6 @@
 # Método Bairstow
 
-r y s vienen a ser las raices que yo crea, mis corazonadas y en base al resultado, corregiré estas corazonadas.
+_r_ y _s_ vienen a ser las raices que yo crea, mis corazonadas y en base al resultado, corregiré estas corazonadas.
 ```
 def cuadratica(a,b,c):
     discriminante = b**2 - 4*a*c

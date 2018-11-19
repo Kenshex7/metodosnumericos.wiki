@@ -1,7 +1,10 @@
 # Método de la Falsa Posición
 
+Al igual que el método de bisección se aproxima a la raíz el método de la falsa posición hace exactamente lo mismo, sólo que utiliza la formula:
 
-Xr=x0-(fx0/f'x0)
+**Xr=x0-(fx0/f'x0)**
+
+Para hacer aproximaciones más rapidas a un error aceptable en la raíz.
 
 ```
 def f(x):

@@ -1,5 +1,5 @@
 # Método Lagrange
-En el método de lagrange se utiliza las formulas de lagrange, la cual consiste en:
+En el método de lagrange se utiliza para interpolar con las formulas de Lagrange, las cuales consisten en:
 **Pn(x)=sumatoria(fi*Productorio((x-xj)/(xi-xj)))**
 
 ```
@@ -30,3 +30,4 @@ plt.plot(x2,y2)
 1.13 seconds
 4.11818181818182*x**3 + 2.47754545454545*x**2 - 2.96156*x + 0.33
 ```
+![Lagrange](https://raw.githubusercontent.com/Kenshex7/metodosnumericos/master/Lagrange.PNG)

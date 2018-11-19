@@ -1,10 +1,11 @@
 # Método de la Matriz Inversa
 
 Se puede obtener la solución a un sistema de ecuaciones al multiplicar una matriz por su inversa. La cual siempre tiene una matriz de identidad. La cual se obtiene con una serie de pasos.
+**
 A^-1=1/|A|
 
 |A|=Σ (-1)^i+j aij Dij
-
+**
 ```
 def createMatriz(m,n,v):
 

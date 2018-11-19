@@ -1,13 +1,9 @@
-```
-def createMatrix(m,n, valor=0):
-    C = []
-    for i in range(m):
-        C.append([])                            #could be c.append([valor]*n)
-        for j in range(n):
-            C[i].append(valor)
-    return C
-```
+#Método por Factorización LU
 
+En este método se hace algo parecido al método de Eliminación gaussiana, solo que en ese método se guardan los factores que se utilizan en las filas anteriores en otra matriz inicializada con diagonal en 1 y los demás 0's.
+
+Después se evalúa la matriz de los factores, matriz **L**, con los resultados iniciales de las ecuaciones.
+Finalmente se sustituyen los valores resultantes de las variables obtenidos con la matriz **L** y se despejan en la matriz **U** que es la matriz principal en la cual se hacen las operaciones fundamentales.
 ```
 U = createMatrix(3,3)
 U[0] = [1,0,3]

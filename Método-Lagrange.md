@@ -1,9 +1,8 @@
 # Método Lagrange
-```
-from sympy import *
-import matplotlib.pyplot as plt
-import numpy as np
+En el método de lagrange se utiliza las formulas de lagrange, la cual consiste en:
+**Pn(x)=sumatoria(fi*Productorio((x-xj)/(xi-xj)))**
 
+```
 x=[0,0.33,0.66,1]
 y=[1,1.391,1.935,2.718]
 pL=''

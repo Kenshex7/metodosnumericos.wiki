@@ -1,4 +1,10 @@
 # Método de Interpolación Polinomial
+
+Este método lo que busca es encontrar los valores dentro de un rango en el que se conocen los extremos.
+Primero se tiene un sistema de ecuaciones en los que se ponen los valores de cada _x_ que se desean ver con el exponente de 0 hasta _n_ que es el numero de elementos del polinomio en una matriz.
+
+Despúes resolvemos la matriz por medio del método de la matriz inversa con elementos del código de matriz inversa. Y estos valores se pueden utilizar para interpolar en cualquier valor de _x_.
+
 ```
 def evalPolinomio(coef,x):
     y = []
@@ -9,6 +15,7 @@ def evalPolinomio(coef,x):
             y[i] += (x[i]**c) * coef[c]
     return y
 ```
+
 ```
 x = [1950,1960,1970,1980,1990,2000]
 y = createMatrix(6,1,0)
@@ -39,3 +46,4 @@ plt.show()
 [[1, 1950, 3802500, 7414875000, 14459006250000, 28195062187500000], [1, 1960, 3841600, 7529536000, 14757890560000, 28925465497600000], [1, 1970, 3880900, 7645373000, 15061384810000, 29670928075700000], [1, 1980, 3920400, 7762392000, 15369536160000, 30431681596800000], [1, 1990, 3960100, 7880599000, 15682392010000, 31207960099900000], [1, 2000, 4000000, 8000000000, 16000000000000, 32000000000000000]]
 [[841954803085500.5], [-2132601323839.167], [2160633561.208335], [-1094493.2999999993], [277.2079166666668], [-0.02808333333333333]]
 ```
+![Interpolación Polinómica](https://raw.githubusercontent.com/Kenshex7/metodosnumericos/master/Interpolaci%C3%B3n%20polin%C3%B3mica.PNG)

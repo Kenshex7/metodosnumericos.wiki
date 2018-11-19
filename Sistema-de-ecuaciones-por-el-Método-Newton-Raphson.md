@@ -1,4 +1,5 @@
 #Sistema de ecuaciones por el método newton Raphshon
+
 ```
 def dudx(x):
     return 2*x
@@ -9,7 +10,7 @@ def dvdx(x):
 def dvdy(y):
     return 2*y
 ```
-
+Estas funciones regresan la derivada de cada función.
 ```
 def u():
     return x**2 + y**2 -10

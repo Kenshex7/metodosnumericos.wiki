@@ -1,4 +1,6 @@
 # Método Gauss - Seidel
+
+El método es muy simple, se despeja cada _x_ en el sistema de ecuaciones. y se va sustituyendo en la x siguiente hasta encontrar un valor que tenga un error aceptable.
 ```
 def getx1(x2,x3):
     return (210-20*x2-5*x3)/15

@@ -7,8 +7,6 @@ Al igual que el método de bisección se aproxima a la raíz el método de la fa
 Para hacer aproximaciones más rapidas a un error aceptable en la raíz.
 
 ```
-#Elegir valores iniciales x0 y x1
-#Donde haya un cambio de signo
 xarray=np.linspace(10,25,100)
 yarray=np.zeros(100)
 for i in range(100):

@@ -1,14 +1,5 @@
 # Método de Eliminación Gaussiana
-```
-def createMatrix(m,n,v):
-   C = []
-   for i in range(m):
-       C.append([])
-       for j in range(n):
-           C[i].append(v)
-   return C
-```
-
+El método de eliminación Gaussiana se utiliza para resolver sistemas de ecuaciones utilizando operaciones fundamentales entre filas hasta dejar en cero el coeficiente de todas las variables en una fila para encontrar el valor de una variable y así despejar el siguiente sistema hacia arriba sustituyendo el valor encontrado y encontrando el valor de todas las variables.
 ```
 MA = createMatrix(4,5,0)
 MA[0] = [1,-1,2,-1,-8]
@@ -37,7 +28,7 @@ for i in range(4):
             MA[j][k] += T[0][k]
 print(MA)
 ```
-
+Primero creamos una variable con las dimensiones del sistemas de ecuaciones y después se utilizan filas temporales con operaciones fundamentales basadas en los valores de la fila pivote.
 ```
 B = createMatrix(4,1,0)
 for i in range(3,-1,-1):
@@ -48,6 +39,7 @@ for i in range(3,-1,-1):
         B[i][0] -= MA[i][j]*B[j][0]
 print(B)
 ```
+Finalmente se comparan los valores de la matriz con los resultados del sistema de ecuaciones para así despejar los valores de las variables.
 ```
 [[1.0, -1.0, 2.0, -1.0, -8.0], [0.0, 1.0, -0.5, 0.5, 3.0], [-0.0, -0.0, 1.0, 1.0, 4.0], [0.0, 0.0, 0.0, 1.0, 2.0]]
 [[-7.0], [3.0], [2.0], [2.0]]

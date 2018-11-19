@@ -1,5 +1,6 @@
 # Método de la Matriz Inversa
 
+Se puede obtener la solución a un sistema de ecuaciones al multiplicar una matriz por su inversa. La cual siempre tiene una matriz de identidad. La cual se obtiene con una serie de pasos.
 A^-1=1/|A|
 
 |A|=Σ (-1)^i+j aij Dij
@@ -19,13 +20,13 @@ def createMatriz(m,n,v):
 
    return C
 ```
- 
+ Esta función crea una matriz con dimensiones _m_, _n_ inicializados en el valor _v_.
 ```
 def getDimensiones(A):
 
    return(len(A), len(A[0]))
 ```
- 
+Esta función obtiene las dimensiones de la matriz.
 ```
 def sumMatrices(A,B):
 
@@ -49,7 +50,7 @@ def sumMatrices(A,B):
 
    return C
 ```
-
+Esta función obtiene una suma de matrices.
 ```
 def mulMatrices(A,B):
 
@@ -75,7 +76,7 @@ def mulMatrices(A,B):
 
    return C
 ```
-   
+Esta función obtiene la multiplicación de las matrices multiplicando una fila por otra y sumando los resultados.
 ```
 def getMenorMatriz(A,r,c):
 
@@ -108,9 +109,6 @@ def getMenorMatriz(A,r,c):
                Cj = j-1
 
            C[Ci][Cj] = A[i][j]
-
- 
-
    return C
 ```
  
@@ -141,7 +139,7 @@ def detMatriz(A):
 
    return det
 ```
- 
+Esta función regresa el determinante de la matriz
 ```
 def getMatrizAdyacente(A):
 
@@ -157,7 +155,7 @@ def getMatrizAdyacente(A):
 
    return C
 ```
- 
+Esta función obtiene la matriz adyacente.
 ```
 def getMatrizTranspuesta(A):
 
@@ -173,7 +171,7 @@ def getMatrizTranspuesta(A):
 
    return C
 ```
- 
+Esta función obtiene la matriz transpuesta.
 ```
 def getMatrizInversa(A):
 
@@ -201,7 +199,7 @@ def getMatrizInversa(A):
 
    return C
 ```
-   
+Esta función obtiene la matriz inversa.
 ```
 A = createMatriz(3,3,0)
 
@@ -230,7 +228,7 @@ B = mulMatrices(invA, C)
 
 print(B)
 ```
-
+Para obtener los resultados simplemente se multiplica la matriz con los resultados con la matriz inversa.
 ```
 [[0.2711864406779661, -0.1016949152542373, 0.11864406779661017], [-0.1016949152542373, 0.288135593220339, -0.1694915254237288], [-0.01694915254237288, -0.11864406779661017, 0.3050847457627119]]
 [[1.0], [-0.9999999999999999], [3.0000000000000004]]

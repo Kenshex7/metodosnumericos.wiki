@@ -1,6 +1,6 @@
 # Método Bairstow
 
-r y s vienen a ser las raices que yo crea, mis corazonadas y en base al resultado, corregiré estas corazonadas
+r y s vienen a ser las raices que yo crea, mis corazonadas y en base al resultado, corregiré estas corazonadas.
 ```
 def cuadratica(a,b,c):
     discriminante = b**2 - 4*a*c
@@ -16,6 +16,7 @@ def cuadratica(a,b,c):
     xi = math.sqrt(abs(discriminante)) / (2*a)
     return [(xr,xi),(xr,-xi)]
 ```
+En la funcion _cuadrática_ se sacan las discriminantes de la ecuación.
 ```
 def bn(a):
     return a[-1]
@@ -24,6 +25,7 @@ def bn1(a,b,r):
 def bi(i,a,r,s,b):
     return a[i] + r*b[0] + s*b[1]
 ```
+Las funciones _b_ son los valores iniciales de los coeficientes mas _r_ y _s_ veces el valor anterior.
 ```
 def cn(b):
     return bn(b)
@@ -32,12 +34,14 @@ def cn1(b,c,r):
 def ci(i,b,r,s,c):
     return bi(i,b,r,s,c)
 ```
+Las funciones de _c_ son las mismas _b_'s utilizando las funciones _b_.
 ```
 def deltaS(b,c):
      return ((-b[1]/c[2]) + (b[0]/c[1])) / ((c[3]/c[2]) - (c[2]/c[1]))
 def deltaR(b,c,dS):
      return (-b[0]/c[1]) - ((c[2]/c[1])* dS)
 ```
+Las funciones _delta_ regresan la diferencia de las _b_'s entre las _c_'s para así sumarlas al valor de _r_ y _s_ y tener una aproximación con menor error en las nuevas _r_ y _s_.
 ```
 r = -1
 s = -1
@@ -79,6 +83,7 @@ while True:
         raices.insert(0,-a[0]/a[1])
         break
 ```
+En la función principal se van haciendo las aproximaciones hasta que se tenga un error menor al especificado.
 ```
 print(raices)
 [[(4.28863263976258, 0.21908112844218794), (4.28863263976258, -0.21908112844218794)], [(7.369729773514153, 0), (-7.346995053039312, 0)]]
